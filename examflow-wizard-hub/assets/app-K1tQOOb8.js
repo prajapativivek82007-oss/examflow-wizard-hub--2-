@@ -1,0 +1,1 @@
+import{t as e}from"./AppShell-CjgMMlBb.js";import{r as t,u as n}from"./index-B0KIdYX9.js";var r=n(),i=()=>(0,r.jsx)(e,{children:(0,r.jsx)(t,{})});export{i as component};
